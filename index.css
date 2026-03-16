@@ -1,0 +1,53 @@
+.borda{
+    border: double;
+}
+table{
+    width: 90%;
+    margin:auto;
+    margin-top: 1vh;
+    height: 97vh;
+}
+td{
+    width:5%;
+height: 6.56vh;
+ 
+    text-align:center;
+}
+*{
+    margin: 0;
+
+
+}
+div{
+    text-align: left;
+}
+.naometais {
+     background-color: rgb(212, 101, 147);
+}
+      .gasesnobres {
+        background-color: rgb(97, 95, 248);
+      }
+ .metaisalcalinos {
+    background-color: rgb(219, 133, 75);
+ }
+ .metaisalcalinosterrosos {
+    background-color: rgb(217, 219, 88);
+ }
+ .semimetais {
+    background-color: rgb(149, 85, 233);
+ }
+ .halogenios {
+    background-color: rgb(187, 70, 70);
+ }
+ .outrosmetais{
+    background-color: rgb(48, 202, 117);
+ }
+ .metaisdetransicao{
+    background-color: aquamarine;
+ }
+ .lantanídeos{ 
+    background-color: rgba(0, 162, 255, 0.753);
+ }
+.actinídios{
+    background-color: rgb(151, 74, 44);
+}
